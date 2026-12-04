@@ -112,7 +112,6 @@ Analysis of staff and shareholder records
 |---|---|
 | Kali Linux 2026.3 (VirtualBox) | Testing environment |
 | Chromium | Manual reconnaissance, login-form interaction, and directory-listing review |
-| Burp Suite Community | HTTP request inspection and replay, as documented in the assessment report |
 | `pdf2john.pl` | Extraction of password-cracking hashes from encrypted PDF files |
 | John the Ripper | Offline wordlist-based password assessment |
 | `rockyou.txt` | Wordlist used during the PDF password assessment |
